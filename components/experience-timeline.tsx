@@ -7,6 +7,7 @@ interface TimelineEntry {
   title: string;
   subtitle: string;
   period: string;
+  location?: string;
   description: string;
   highlights: string[];
   tags: string[];
@@ -16,67 +17,102 @@ const timelineEntries: TimelineEntry[] = [
   {
     id: "graduate-researcher",
     title: "Graduate Researcher",
-    subtitle: "University of Minnesota",
+    subtitle: "Prof. Zhu-Tian Chen’s Lab · University of Minnesota",
     period: "Apr 2026 — Present",
     description:
-      "Developing human-in-the-loop robot manipulation systems that connect Meta Quest 3 teleoperation with CAD and RGB-D tracking for a Trossen WidowX AI manipulator.",
+      "Working in Prof. Zhu-Tian Chen’s lab, developing human-in-the-loop systems for scalable robot demonstration collection and learning-based manipulation.",
     highlights: [
-      "Implemented task-frame calibration, articulated-joint tracking, inverse kinematics, and safety-gated MuJoCo validation.",
-      "Validated Quest-based hardware control at 90 Hz with zero IK failures during a 51-second run.",
+      "Building multimodal data-collection pipelines that synchronize RGB-D observations, robot state, and human demonstrations for bimanual manipulation.",
+      "Preparing datasets and model-training workflows for imitation learning, vision-based policy evaluation, and simulation-to-real validation.",
     ],
-    tags: ["Teleoperation", "Meta Quest 3", "MuJoCo", "Inverse Kinematics"],
+    tags: [
+      "Robot Learning",
+      "Data Collection",
+      "Model Training",
+      "Human-in-the-Loop",
+      "Sim-to-Real",
+    ],
   },
   {
     id: "umn-robotics",
     title: "University of Minnesota Twin Cities",
-    subtitle: "M.S. Robotics",
+    subtitle: "M.S. Robotics · GPA 3.83/4.00",
     period: "Aug 2025 — May 2027",
     description:
-      "Graduate study focused on perception, simulation, autonomous systems, and the practical integration of intelligent software with physical machines.",
+      "Graduate training at the intersection of perception, autonomy, and intelligent physical systems, with an emphasis on translating algorithms into reliable behavior in simulation and on real robots.",
     highlights: [
-      "Building across robotics, computer vision, XR, embedded systems, and simulation-to-real deployment.",
-      "Applying research concepts through reproducible systems, hardware validation, and measured experiments.",
+      "Relevant coursework: Computer Vision, Intelligent Robotic Systems, Artificial Intelligence I & II, Machine Learning, and Mixed Reality Systems.",
+      "Building a systems-level foundation in sensing, learning, planning, and control for reliable deployment on physical robotic platforms.",
     ],
-    tags: ["Robotics", "Perception", "Simulation", "Physical AI"],
+    tags: [
+      "Computer Vision",
+      "Robot Learning",
+      "Planning & Control",
+      "Simulation-to-Real",
+    ],
   },
   {
     id: "samaritan-ai",
     title: "SamaritanBio",
     subtitle: "Lead Technical Engineer · MedTech Startup",
     period: "Nov 2024 — Jun 2025",
+    location: "New Delhi",
     description:
-      "Led end-to-end development of a smart medical device spanning mechanical design, electronics integration, embedded firmware, and prototype validation.",
+      "Led end-to-end product development of a smart medical device, translating user and stakeholder needs into product requirements across mechanical design, electronics, embedded firmware, and prototype validation.",
     highlights: [
+      "Managed the product-development lifecycle across requirements definition, concept iteration, rapid prototyping, subsystem integration, and stakeholder demonstrations.",
       "Built and integrated CAD, 3D-printed parts, sensors, electronics, and ESP32 firmware into a working prototype presented to investors and hospitals.",
       "Designed 24-hour reliability tests that improved signal stability and reduced measurement inconsistency by 87%.",
     ],
-    tags: ["ESP32", "Medical Devices", "CAD", "Prototype Validation"],
+    tags: [
+      "Product Development",
+      "Product Management",
+      "MedTech",
+      "Embedded Systems",
+      "Prototype Validation",
+    ],
   },
   {
     id: "swachh-io",
     title: "Swachh.io",
     subtitle: "R&D Engineer · Environmental Solutions Startup",
     period: "May 2024 — Nov 2024",
+    location: "New Delhi",
     description:
-      "Supported end-to-end development of environmental monitoring and pollution-control prototypes intended for real-world deployment.",
+      "Developed on-vehicle air-pollution mitigation technologies for new vehicles and retrofit applications in collaboration with IIT Delhi, contributing from system design through prototype validation.",
     highlights: [
-      "Coordinated more than four interns across mechanical, electronics, and software workstreams.",
+      "Coordinated a team of more than four interns working across mechanical, electronics, sensing, and software subsystems.",
+      "Contributed to product management and design for manufacturing (DFM), including subsystem integration, testing, and technical documentation for real-world vehicle deployment.",
       "Contributed simulation and validation work used in reports that helped secure a $50K+ grant.",
     ],
-    tags: ["Environmental Systems", "R&D", "Simulation", "Technical Leadership"],
+    tags: [
+      "Vehicle Emissions",
+      "Product Management",
+      "DFM",
+      "System Integration",
+      "Technical Leadership",
+    ],
   },
   {
     id: "iit-guwahati",
     title: "Indian Institute of Technology · Guwahati",
     subtitle: "Bachelor of Technology · Engineering Physics",
     period: "Jul 2020 — May 2024",
+    location: "Guwahati, India",
     description:
-      "Built an interdisciplinary engineering foundation that now informs work across robotics, sensing, embedded systems, and quantitative experimentation.",
+      "Built an interdisciplinary foundation across physics, computation, electronics, modeling, and optimization that now informs my work in robotics and intelligent physical systems.",
     highlights: [
-      "Developed the analytical and hands-on engineering foundation for later work in mechatronics and intelligent physical systems.",
-      "Graduated before moving into startup engineering roles and advanced robotics study.",
+      "Relevant coursework: Deep Learning; Big Data Analytics: Tools & Techniques; Simulation Techniques in Physical Systems; Optimization Methods in Engineering; Signals and Systems; Digital Electronics and Microprocessors; and Measurement Techniques.",
+      "Served as a Core Team Member of the Robotics Club at IIT Guwahati, contributing to hands-on robotics projects, peer learning, and technical activities.",
+      "Combined analytical coursework with laboratory and project experience spanning electronics, sensing, simulation, and computational methods.",
     ],
-    tags: ["Engineering Physics", "B.Tech.", "IIT Guwahati"],
+    tags: [
+      "Engineering Physics",
+      "Deep Learning",
+      "Simulation",
+      "Embedded Systems",
+      "Robotics Club",
+    ],
   },
 ];
 
@@ -224,6 +260,9 @@ export function ExperienceTimeline() {
                   aria-label={`${entry.title} details`}
                 >
                   <div className="experience-details-inner">
+                    {entry.location ? (
+                      <p className="experience-location">{entry.location}</p>
+                    ) : null}
                     <p className="experience-description">{entry.description}</p>
                     <ul>
                       {entry.highlights.map((highlight) => (
