@@ -71,6 +71,8 @@
   .header {
     min-height: 58px;
     gap: 0.7rem;
+    padding-right: max(1rem, env(safe-area-inset-right));
+    padding-left: max(1rem, env(safe-area-inset-left));
   }
 
   .divider,
@@ -84,6 +86,6 @@
   }
 
   .experience {
-    height: calc(100vh - 58px);
+    height: calc(100svh - 58px);
   }
 }

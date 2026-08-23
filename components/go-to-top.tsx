@@ -45,9 +45,6 @@ export function GoToTop() {
       onClick={returnToTop}
       aria-label="Go to top"
       tabIndex={isVisible ? 0 : -1}
-    >
-      <span aria-hidden="true">↑</span>
-      <span>Top</span>
-    </button>
+    />
   );
 }

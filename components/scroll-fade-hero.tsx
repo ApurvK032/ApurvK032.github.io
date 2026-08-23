@@ -161,7 +161,10 @@ export function ScrollFadeHero({ email, phone }: ScrollFadeHeroProps) {
           origin.y + (targetY - origin.y) * convergenceProgress;
         const translateX = desiredX - sourceX;
         const translateY = desiredY - sourceY;
-        const scale = 1 + convergenceProgress;
+        const scale =
+          window.innerWidth <= 560
+            ? 1 + convergenceProgress * 0.35
+            : 1 + convergenceProgress;
 
         source.style.transform = `translate3d(${translateX}px, ${translateY}px, 0) scale(${scale})`;
         source.style.zIndex = "2";

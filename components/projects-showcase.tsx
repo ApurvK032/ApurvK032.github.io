@@ -223,7 +223,7 @@ const otherTechnicalWork = [
     href: "https://github.com/ApurvK032/Autonomous-Car-Parking-Bot",
   },
   {
-    title: "MREx",
+    title: "Meta Ray-Ban Extended App",
     category: "Wearable devices · Android",
     href: "https://github.com/ApurvK032/meta-ray-ban-extended-app",
   },

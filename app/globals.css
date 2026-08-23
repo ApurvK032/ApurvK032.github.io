@@ -1788,8 +1788,13 @@ body {
 }
 
 @media (max-width: 800px) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
   .experience-section {
-    padding: 3rem 1.5rem 9rem;
+    padding: 3rem max(1.25rem, env(safe-area-inset-right)) 8rem
+      max(1.25rem, env(safe-area-inset-left));
   }
 
   .journey-heading {
@@ -1799,6 +1804,7 @@ body {
   .experience-trigger {
     grid-template-columns: 2.5rem minmax(0, 1fr);
     gap: 0.9rem;
+    align-items: start;
     padding-block: 1.75rem;
   }
 
@@ -1810,6 +1816,7 @@ body {
   .experience-period {
     grid-column: 2;
     justify-self: start;
+    white-space: normal;
   }
 
   .experience-details-inner {
@@ -1817,7 +1824,8 @@ body {
   }
 
   .projects-section {
-    padding: 19rem 1.5rem 8rem;
+    padding: 19rem max(1.25rem, env(safe-area-inset-right)) 8rem
+      max(1.25rem, env(safe-area-inset-left));
     background:
       radial-gradient(
         circle at 84% 30rem,
@@ -1839,7 +1847,8 @@ body {
 
   .hobbies-section {
     min-height: 110vh;
-    padding: 31rem 1.5rem 8rem;
+    padding: 31rem max(1.25rem, env(safe-area-inset-right)) 8rem
+      max(1.25rem, env(safe-area-inset-left));
     background: linear-gradient(
       180deg,
       #061739 0,
@@ -1855,7 +1864,10 @@ body {
 
   .contact-section {
     min-height: 120vh;
-    padding: clamp(64rem, 150vh, 82rem) 1.5rem clamp(8rem, 18vh, 12rem);
+    padding: clamp(64rem, 150vh, 82rem)
+      max(1.25rem, env(safe-area-inset-right))
+      clamp(8rem, 18vh, 12rem)
+      max(1.25rem, env(safe-area-inset-left));
     background: linear-gradient(
       180deg,
       #ffffff 0,
@@ -1876,14 +1888,14 @@ body {
   }
 
   .projects-list {
-    gap: 10rem;
-    margin-top: 11rem;
+    gap: 8rem;
+    margin-top: 8rem;
   }
 
   .project-story,
   .project-story--reverse {
     grid-template-columns: 1fr;
-    gap: 4rem;
+    gap: 3rem;
     min-height: 0;
   }
 
@@ -1894,7 +1906,7 @@ body {
 
   .teleop-part-two {
     grid-template-columns: 1fr;
-    gap: 4rem;
+    gap: 3rem;
     margin-top: 0;
   }
 
@@ -1918,13 +1930,38 @@ body {
   }
 
   .other-work {
-    margin-top: 10rem;
+    margin-top: 8rem;
   }
 }
 
 @media (max-width: 560px) {
+  .heading-copy {
+    right: 1.25rem;
+    left: 1.25rem;
+    width: auto;
+    max-width: 22rem;
+  }
+
+  .heading-image {
+    object-position: 68% center;
+  }
+
+  .hero-dock-inner {
+    padding-right: max(1.25rem, env(safe-area-inset-right));
+    padding-left: max(1.25rem, env(safe-area-inset-left));
+  }
+
+  .experience-title {
+    font-size: clamp(1.55rem, 8vw, 2.2rem);
+  }
+
+  .experience-details-inner {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
   .projects-heading h2 {
-    font-size: clamp(2.8rem, 14vw, 4.5rem);
+    font-size: clamp(2.7rem, 13.5vw, 4.5rem);
   }
 
   .hobbies-section h2 {
@@ -1998,7 +2035,21 @@ body {
   }
 
   .project-copy h3 {
-    font-size: clamp(2.5rem, 13vw, 4rem);
+    max-width: 100%;
+    font-size: clamp(2.25rem, 12vw, 4rem);
+  }
+
+  .project-description {
+    margin-top: 1.5rem;
+  }
+
+  .teleop-mode {
+    grid-template-columns: 1.8rem minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+
+  .teleop-mode-demo-link {
+    margin-left: 2.35rem;
   }
 
   .project-facts div {
@@ -2011,7 +2062,7 @@ body {
   }
 
   .other-work-list a {
-    grid-template-columns: 2rem minmax(0, 1fr) 2.5rem;
+    grid-template-columns: 1.6rem minmax(0, 1fr) 2.5rem;
     gap: 0.75rem;
     min-height: 6rem;
   }
@@ -2085,20 +2136,13 @@ body {
   right: clamp(1rem, 2.5vw, 2rem);
   bottom: clamp(1rem, 2.5vw, 2rem);
   z-index: 30;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  min-height: 2.75rem;
-  padding: 0.65rem 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 999px;
-  background: rgba(8, 13, 27, 0.84);
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: rgba(8, 13, 27, 0.76);
   color: #fff;
-  font: inherit;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   box-shadow: 0 0.75rem 2rem rgba(3, 8, 20, 0.16);
   opacity: 0;
   transform: translateY(0.75rem);
@@ -2126,9 +2170,25 @@ body {
   outline-offset: 3px;
 }
 
-.go-to-top span:first-child {
-  font-size: 1.05rem;
-  line-height: 1;
+.go-to-top::before,
+.go-to-top::after {
+  position: absolute;
+  top: 1.34rem;
+  width: 0.82rem;
+  height: 0.2rem;
+  content: "";
+  background: currentColor;
+  border-radius: 999px;
+}
+
+.go-to-top::before {
+  left: 0.75rem;
+  transform: rotate(-45deg);
+}
+
+.go-to-top::after {
+  right: 0.75rem;
+  transform: rotate(45deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2149,5 +2209,53 @@ body {
 
   .hero-dock-contact-link svg {
     display: none;
+  }
+
+  .hero-dock[data-converging="true"] .hero-dock-contact-link svg {
+    display: block;
+  }
+
+  .hero-intro {
+    font-size: clamp(1.95rem, 9.5vw, 2.5rem);
+  }
+
+  .hero-role {
+    font-size: clamp(1.45rem, 7.2vw, 1.9rem);
+  }
+
+  .hero-description {
+    max-width: 18rem;
+    font-size: 0.96rem;
+  }
+
+  .project-eyebrow {
+    gap: 0.65rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.075em;
+  }
+
+  .other-work-copy strong {
+    font-size: 1.2rem;
+  }
+
+  .go-to-top {
+    right: max(0.85rem, env(safe-area-inset-right));
+    bottom: max(0.85rem, env(safe-area-inset-bottom));
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .go-to-top::before,
+  .go-to-top::after {
+    top: 1.21rem;
+    width: 0.74rem;
+  }
+
+  .go-to-top::before {
+    left: 0.7rem;
+  }
+
+  .go-to-top::after {
+    right: 0.7rem;
   }
 }
