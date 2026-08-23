@@ -203,8 +203,8 @@ const projects: Project[] = [
 
 const otherTechnicalWork = [
   {
-    title: "Warehouse Bot",
-    category: "Planning · Optimization",
+    title: "Warehouse Pick-and-Drop Optimization",
+    category: "Path planning · Search optimization",
     href: "https://github.com/ApurvK032/WarehouseBot-Pick-and-Drop-Optimization",
   },
   {
@@ -251,7 +251,6 @@ export function ProjectsShowcase() {
     <section className="projects-section" aria-labelledby="projects-title">
       <div className="projects-shell">
         <header className="projects-heading">
-          <p>Selected projects</p>
           <h2 id="projects-title">What I’ve been building lately.</h2>
         </header>
 

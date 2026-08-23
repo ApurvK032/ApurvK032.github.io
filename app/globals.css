@@ -596,15 +596,6 @@ body {
   margin: 0 auto;
 }
 
-.projects-heading p {
-  margin: 0 0 1.25rem;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.17em;
-  text-transform: uppercase;
-}
-
 .projects-heading h2 {
   max-width: 13ch;
   margin: 0;
