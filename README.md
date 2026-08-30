@@ -32,7 +32,7 @@ The production export is written to `out/`.
 - Edit featured projects in `components/projects-showcase.tsx`.
 - Edit experience and education in `components/experience-timeline.tsx`.
 - Edit hobbies and page order in `app/page.tsx`.
-- Replace the downloadable résumé at `public/resume/Apurv_Kushwaha_Resume_2026.pdf`.
+- Replace the downloadable résumé at `public/resume/Apurv_Kushwaha_Resume.pdf`.
 
 ## Asset structure
 

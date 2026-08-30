@@ -10,7 +10,7 @@ website: https://apurvkushwaha.com/
 siteTitle: Apurv Kushwaha | Robotics Portfolio
 siteDescription: Robotics portfolio for Apurv Kushwaha featuring human-in-the-loop manipulation, computer vision, XR, embedded systems, and autonomous robotics.
 siteUrl: https://apurvkushwaha.com/
-resumeFile: /resume/Apurv_Kushwaha_Resume_2026.pdf
+resumeFile: /resume/Apurv_Kushwaha_Resume.pdf
 resumeStatus: Resume PDF is available here for quick review.
 ogImage: /og-image.svg
 ---

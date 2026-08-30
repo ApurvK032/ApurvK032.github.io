@@ -231,7 +231,7 @@ export function ScrollFadeHero({ email, phone }: ScrollFadeHeroProps) {
           <a
             className="hero-dock-resume"
             data-contact-source="resume"
-            href="/resume/Apurv_Kushwaha_Resume_2026.pdf"
+            href="/resume/Apurv_Kushwaha_Resume.pdf"
             target="_blank"
             rel="noreferrer"
           >
