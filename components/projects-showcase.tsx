@@ -201,6 +201,24 @@ const projects: Project[] = [
   },
 ];
 
+const researchPapers = [
+  {
+    title: "Probabilistic Physics Digital Twin for Human-Robot Interaction",
+    authors: [
+      "Y. Hu",
+      "H. Chandirasekar",
+      "A. Kushwaha",
+      "J. King",
+      "Z.-T. Chen",
+    ],
+    status: "Under review · IEEE ICRA 2027",
+    href: "https://arxiv.org/abs/2610.19336",
+  },
+];
+
+const googleScholarUrl =
+  "https://scholar.google.com/citations?user=1XwQNOMAAAAJ";
+
 const otherTechnicalWork = [
   {
     title: "Warehouse Pick-and-Drop Optimization",
@@ -578,6 +596,54 @@ export function ProjectsShowcase() {
             );
           })}
         </div>
+
+        <section
+          className="other-work research-papers"
+          aria-labelledby="research-papers-title"
+        >
+          <h2 id="research-papers-title">Research papers</h2>
+          <ul className="other-work-list">
+            {researchPapers.map((paper, index) => (
+              <li key={paper.title}>
+                <a href={paper.href} target="_blank" rel="noreferrer">
+                  <span className="other-work-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="other-work-copy">
+                    <span className="research-paper-main">
+                      <strong>{paper.title}</strong>
+                      <span className="research-paper-authors">
+                        {paper.authors.map((author, authorIndex) => (
+                          <span key={author}>
+                            {authorIndex > 0 ? ", " : null}
+                            {author === "A. Kushwaha" ? (
+                              <b>{author}</b>
+                            ) : (
+                              author
+                            )}
+                          </span>
+                        ))}
+                        {" · arXiv"}
+                      </span>
+                    </span>
+                    <span>{paper.status}</span>
+                  </span>
+                  <span className="other-work-arrow" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a
+            className="project-link"
+            href={googleScholarUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google Scholar <span aria-hidden="true">↗</span>
+          </a>
+        </section>
 
         <section
           className="other-work"
