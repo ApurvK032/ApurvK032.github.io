@@ -40,6 +40,7 @@ type TeleopMode = {
   label: string;
   demoHref: string;
   demoLabel: string;
+  codeHref: string;
 };
 
 const teleopModes: TeleopMode[] = [
@@ -65,6 +66,7 @@ const teleopModes: TeleopMode[] = [
     label: "Teleoperation using Meta Quest 3 controllers",
     demoHref: "https://www.youtube.com/watch?v=5dVzGSaLcpU",
     demoLabel: "Watch demo",
+    codeHref: "https://github.com/ApurvK032/bimanual-teleop-data-collection",
   },
   {
     id: "leader",
@@ -91,6 +93,7 @@ const teleopModes: TeleopMode[] = [
     label: "RGB-D leader-arm joint mimicry",
     demoHref: "https://www.youtube.com/watch?v=pCG0TpFCu6Q",
     demoLabel: "Watch demo",
+    codeHref: "https://github.com/ApurvK032/visual-teleop",
   },
 ];
 
@@ -134,70 +137,99 @@ const projects: Project[] = [
   },
   {
     number: "02",
-    category: "Mixed reality · Computer vision",
-    title: "Meta Quest 3 Bowling Ball Tracker",
+    category: "Manipulation · Perception · Sim-to-real RL",
+    title: "MIRA: Markerless Reactive Arm",
     description:
-      "A mixed-reality bowling analysis pipeline that sends Quest camera frames to a nearby GPU, tracks the ball through the shot, reconstructs its motion in lane coordinates, and returns a compact result for in-headset replay.",
+      "A WidowX AI arm that stacks cubes while a person keeps moving them. Objects are tracked in 6D from one RGB-D camera using only their CAD models, with no markers, and reinforcement-learning policies trained entirely in MuJoCo run unchanged on the real arm.",
     facts: [
-      { label: "Perception", value: "Classical seed detection + live SAM2 tracking" },
-      { label: "System", value: "Quest capture → laptop analysis → headset replay" },
-      { label: "Output", value: "Lane-space trajectory and shot statistics" },
+      { label: "Perception", value: "6D poses at ~60 fps; 0 wrong poses in 16,274 simulated test frames" },
+      { label: "Hardware", value: "2.1 mm RMS camera-to-arm calibration; 10/10 scripted stacks" },
+      { label: "Sim-to-real RL", value: "Early real-arm runs: 5 of 8 stacks from in-range starts, median 4.6 s" },
     ],
-    href: "https://github.com/ApurvK032/quest3-bowling-ball-tracking",
-    links: [
-      {
-        label: "Narrated demo video",
-        href: "/media/projects/meta-quest-bowling-narrated-demo.mp4",
-      },
-    ],
-    primaryImage: "/media/projects/previews/quest-bowling-45-60.mp4",
-    primaryPoster:
-      "/images/projects/posters/quest-bowling-45-60-poster.webp",
+    href: "https://github.com/ApurvK032/mira-manipulation",
+    primaryImage: "/media/projects/previews/mira-rl-stack.mp4",
+    primaryPoster: "/images/projects/posters/mira-rl-stack-poster.webp",
     primaryAlt:
-      "Bowling vision pipeline demonstrating YOLO seeding, SAM2 tracking, and lane replay",
-    insetImage: "/images/projects/quest-bowling-figure-2-flowchart.png",
+      "A WidowX AI arm picks up a red cube and stacks it on a green cube using learned policies, with the camera's tracking overlay inset",
+    insetImage: "/images/projects/mira-real-stack.webp",
     insetAlt:
-      "Figure 2 flowchart showing the end-to-end Quest and laptop interaction flow",
+      "Red cube stacked on the green cube by the real arm, seen from the robot's camera",
+    insetLabel: "Stacked on the real arm",
     caption: "",
     containPrimary: true,
     darkPrimary: true,
-    containInset: true,
   },
   {
     number: "03",
-    category: "Computer vision · Computational photography",
-    title: "Semantic-Aware Image Retargeting",
+    category: "Humanoids · Reinforcement learning",
+    title: "π-WBC: Humanoid Whole-Body Control",
     description:
-      "A class-aware content-retargeting pipeline that adapts its energy function to image composition. DINOv3 predicts composition class, Depth Anything 3 and RGB-VST expose geometry and visual saliency, and a multi-operator stage combines cropping, scaling, and depth-aware seam carving to preserve important content.",
+      "A PPO teacher-student whole-body controller for a 29-DoF humanoid, trained in Isaac Lab and run without retraining in three simulators. On top of it, a pick-and-place task generates the camera demonstrations that will train a vision-language-action model.",
     facts: [
-      { label: "Semantics", value: "DINOv3 composition classification" },
-      { label: "Spatial cues", value: "Depth Anything 3 + RGB-VST saliency" },
-      { label: "Retargeting", value: "Crop, scale, and depth-aware seam carving" },
+      { label: "Robustness", value: "1 fall in 66,000 MuJoCo test episodes without kicks; survives 2.5 m/s kicks at least 95% of the time" },
+      { label: "Sim-to-sim", value: "One policy across Isaac Lab (Newton), Isaac Sim (PhysX) and MuJoCo" },
+      { label: "Task and data", value: "94.8% of 384 unseen layouts solved; 2,000 demonstration episodes recorded" },
     ],
-    href: "https://github.com/ApurvK032/cv5561-f25-team-asa",
-    links: [
-      {
-        label: "Project video",
-        href: "/media/projects/semantic-aware-image-retargeting-final-video.mp4",
-      },
-      {
-        label: "View poster",
-        href: "/media/projects/semantic-aware-image-retargeting-poster.pdf",
-      },
-    ],
-    primaryImage: "/images/projects/semantic-energy-breakdown.webp",
+    href: "https://github.com/ApurvK032/pi-wbc",
+    primaryImage: "/media/projects/previews/pi-wbc-pick-and-place.mp4",
+    primaryPoster: "/images/projects/posters/pi-wbc-pick-and-place-poster.webp",
     primaryAlt:
-      "Semantic energy maps showing depth, saliency, composition, and final retargeted outputs",
-    primaryLabel: "Semantic signals and retargeted outputs",
-    insetImage: "/images/projects/semantic-retargeting-pipeline.webp",
+      "A simulated Unitree G1 walks to a table, picks up a red can and drops it in a bin, shown beside its head-camera view",
+    insetImage: "/images/projects/pi-wbc-kick-recovery.webp",
     insetAlt:
-      "Pipeline from composition, depth, and saliency analysis through energy-map construction and retargeting",
-    insetLabel: "Semantic-aware retargeting pipeline",
+      "The simulated G1 recovering from a kick while walking",
+    insetLabel: "Kicked at 2 m/s while walking",
     caption: "",
     containPrimary: true,
-    containInset: true,
-    rotatePrimary: true,
-    rotateInset: true,
+    darkPrimary: true,
+  },
+  {
+    number: "04",
+    category: "Agentic AI · Dexterous manipulation",
+    title: "dex-coder: LLM-Written Controllers",
+    description:
+      "Instead of training a policy, an LLM coding agent writes, debugs and improves the perception and control code for a Unitree G1 with a Dex3 hand, from RGB-D cameras alone. The result is scored on layouts, physics and sensing conditions the agent never saw.",
+    facts: [
+      { label: "Result", value: "5 of 5 agent runs produced a working camera-only controller" },
+      { label: "Generalization", value: "92-100% success on unseen layouts under every held-out condition" },
+      { label: "Cost", value: "About $2.60 and 17 minutes per controller, no human in the loop" },
+    ],
+    href: "https://github.com/ApurvK032/dex-coder",
+    primaryImage: "/media/projects/previews/dex-coder-vision-sort.mp4",
+    primaryPoster: "/images/projects/posters/dex-coder-vision-sort-poster.webp",
+    primaryAlt:
+      "A simulated humanoid hand sorts a cube into a bin using a controller written by an LLM agent, beside the robot's head-camera view",
+    insetImage: "/images/projects/dex-coder-stack.webp",
+    insetAlt:
+      "An agent-written controller stacking one cube on another in simulation",
+    insetLabel: "Agent-written stacking controller",
+    caption: "",
+    containPrimary: true,
+    darkPrimary: true,
+  },
+  {
+    number: "05",
+    category: "Robot learning · Vision-language-action",
+    title: "humanoid-vla: Language-Guided Manipulation",
+    description:
+      "Fine-tunes SmolVLA, a 450M-parameter vision-language-action model, so a simulated Unitree G1 sorts colored blocks from instructions such as “Put the green block in the right bin”. Demonstrations come from a scripted expert, and the policy is judged in closed loop on layouts it never trained on.",
+    facts: [
+      { label: "Policy", value: "73% closed-loop success on held-out layouts (51 of 70 episodes)" },
+      { label: "Data", value: "Scripted expert succeeds in 499 of 500 held-out episodes" },
+      { label: "Stack", value: "SmolVLA, LeRobot, PyTorch and MuJoCo on a single RTX 4070" },
+    ],
+    href: "https://github.com/ApurvK032/humanoid-vla",
+    primaryImage: "/media/projects/previews/humanoid-vla-policy-pair.mp4",
+    primaryPoster: "/images/projects/posters/humanoid-vla-policy-pair-poster.webp",
+    primaryAlt:
+      "The fine-tuned policy sorting a green block and a blue block into different bins under two instructions",
+    insetImage: "/images/projects/humanoid-vla-expert.webp",
+    insetAlt:
+      "The scripted expert sorting a block in MuJoCo",
+    insetLabel: "Scripted expert demonstration",
+    caption: "",
+    containPrimary: true,
+    darkPrimary: true,
   },
 ];
 
@@ -212,6 +244,8 @@ const researchPapers = [
       "Z.-T. Chen",
     ],
     status: "Under review · IEEE ICRA 2027",
+    contribution:
+      "My part: dual-camera point-cloud synchronization and arm-trajectory planning.",
     href: "https://arxiv.org/abs/2610.19336",
   },
 ];
@@ -221,23 +255,28 @@ const googleScholarUrl =
 
 const otherTechnicalWork = [
   {
-    title: "Warehouse Pick-and-Drop Optimization",
-    category: "Path planning · Search optimization",
-    href: "https://github.com/ApurvK032/WarehouseBot-Pick-and-Drop-Optimization",
+    title: "ROS LLM Ops",
+    category: "ROS 2 · Nav2 · Local LLM mission planning",
+    href: "https://github.com/ApurvK032/ros-llm-ops",
   },
   {
-    title: "Bayesian Trader",
-    category: "Probabilistic AI · Decision systems",
-    href: "https://github.com/ApurvK032/5512-Final-Stock-Trader",
+    title: "Aria Glasses Teleoperation",
+    category: "Hand tracking · Eye-gesture clutch",
+    href: "https://github.com/ApurvK032/aria-teleop",
   },
   {
-    title: "Kinova Trajectory Planning",
-    category: "Manipulation · MoveIt",
-    href: "https://github.com/ApurvK032/Kinova-Gen3-Trajectory-Planning",
+    title: "Meta Quest 3 Bowling Ball Tracker",
+    category: "Mixed reality · SAM2 tracking",
+    href: "https://github.com/ApurvK032/quest3-bowling-ball-tracking",
+  },
+  {
+    title: "Semantic-Aware Image Retargeting",
+    category: "Computer vision · DINOv3 · Depth Anything 3",
+    href: "https://github.com/ApurvK032/cv5561-f25-team-asa",
   },
   {
     title: "Autonomous Parking Bot",
-    category: "ROS · Gazebo",
+    category: "ROS 2 · Gazebo · Nav2",
     href: "https://github.com/ApurvK032/Autonomous-Car-Parking-Bot",
   },
   {
@@ -332,6 +371,14 @@ export function ProjectsShowcase() {
                             {teleopModes[0].demoLabel}{" "}
                             <span aria-hidden="true">↗</span>
                           </a>
+                          <a
+                            className="teleop-mode-demo-link"
+                            href={teleopModes[0].codeHref}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            View code <span aria-hidden="true">↗</span>
+                          </a>
                         </div>
                       </div>
                     </div>
@@ -359,6 +406,14 @@ export function ProjectsShowcase() {
                             >
                               {teleopModes[1].demoLabel}{" "}
                               <span aria-hidden="true">↗</span>
+                            </a>
+                            <a
+                              className="teleop-mode-demo-link"
+                              href={teleopModes[1].codeHref}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              View code <span aria-hidden="true">↗</span>
                             </a>
                           </div>
                         </div>
@@ -624,6 +679,9 @@ export function ProjectsShowcase() {
                           </span>
                         ))}
                         {" · arXiv"}
+                      </span>
+                      <span className="research-paper-authors">
+                        {paper.contribution}
                       </span>
                     </span>
                     <span>{paper.status}</span>

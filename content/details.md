@@ -1,6 +1,6 @@
 ---
 name: Apurv Kushwaha
-headline: Robotics engineer building perception, embedded, and human-in-the-loop systems across computer vision, XR, mechatronics, and autonomous robotics.
+headline: Robotics M.S. student working on robot learning, manipulation, teleoperation, and perception.
 phone: +1-971-488-6640
 email: kushw022@umn.edu
 location: Minneapolis, MN
@@ -8,7 +8,7 @@ github: https://github.com/ApurvK032
 linkedin: https://www.linkedin.com/in/kushwahaapurv/
 website: https://apurvkushwaha.com/
 siteTitle: Apurv Kushwaha | Robotics Portfolio
-siteDescription: Robotics portfolio for Apurv Kushwaha featuring human-in-the-loop manipulation, computer vision, XR, embedded systems, and autonomous robotics.
+siteDescription: Robotics portfolio for Apurv Kushwaha, M.S. Robotics at the University of Minnesota, featuring robot learning, manipulation, teleoperation, and perception projects on real arms and simulated humanoids.
 siteUrl: https://apurvkushwaha.com/
 resumeFile: /resume/Apurv_Kushwaha_Resume.pdf
 resumeStatus: Resume PDF is available here for quick review.

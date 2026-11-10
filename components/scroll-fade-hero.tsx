@@ -47,7 +47,7 @@ export function ScrollFadeHero({ email, phone }: ScrollFadeHeroProps) {
       dock.dataset.stuck = window.scrollY >= dockThreshold ? "true" : "false";
 
       const experience = document.querySelector<HTMLElement>(
-        ".experience-section",
+        ".projects-section",
       );
       const contactThreshold = experience
         ? experience.getBoundingClientRect().top +
@@ -208,13 +208,15 @@ export function ScrollFadeHero({ email, phone }: ScrollFadeHeroProps) {
             <h1 className="hero-intro">
               Hi! I’m <span className="hero-intro-accent">Apurv</span>.
             </h1>
-            <p className="hero-role">I build intelligent robotic systems.</p>
+            <p className="hero-role">I work on robot learning and manipulation.</p>
             <p className="hero-description">
               <span>
-                Robotics engineer working across <strong>perception, embedded systems,</strong> and{" "}
+                M.S. Robotics at the University of Minnesota, in{" "}
+                <strong>Prof. Zhu-Tian Chen’s lab</strong>.{" "}
               </span>
               <span>
-                <strong>human-in-the-loop robotics</strong>; turning ideas into tested, working systems.
+                From <strong>teleoperation and data collection</strong> to{" "}
+                <strong>learned policies on real hardware</strong>.
               </span>
             </p>
           </div>

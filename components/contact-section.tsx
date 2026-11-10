@@ -67,11 +67,11 @@ export function ContactSection({
           ))}
         </div>
         <h2 id="contact-title">
-          <span>Looking for robotics,</span>
-          <span>perception, embedded,</span>
-          <span>or product-development</span>
+          <span>Open to robot learning</span>
+          <span>and manipulation roles,</span>
+          <span>and PhD positions.</span>
           <span>
-            roles? <a href={`mailto:${email}`}>Let&apos;s talk.</a>
+            <a href={`mailto:${email}`}>Let&apos;s talk.</a>
           </span>
         </h2>
       </div>
