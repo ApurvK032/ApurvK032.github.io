@@ -314,20 +314,11 @@ body {
 
 .experience-section {
   min-height: 100vh;
-  padding: 31rem clamp(2rem, 6vw, 7.5rem) clamp(5rem, 10vh, 8rem);
+  padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 6vw, 7.5rem)
+    clamp(10rem, 20vh, 16rem);
   overflow-x: clip;
   color: #111318;
-  background: linear-gradient(
-    180deg,
-    #061739 0,
-    #102d78 5rem,
-    #315bbd 10rem,
-    #7694e7 15rem,
-    #cbd8ff 20rem,
-    #f2f6ff 24rem,
-    #ffffff 28rem,
-    #ffffff 100%
-  );
+  background: #ffffff;
 }
 
 .experience-shell {
@@ -1470,9 +1461,19 @@ body {
 }
 
 .hobbies-section {
-  padding: 0 clamp(2rem, 6vw, 7.5rem) clamp(5rem, 10vh, 8rem);
+  padding: 31rem clamp(2rem, 6vw, 7.5rem) clamp(5rem, 10vh, 8rem);
   color: #0b1734;
-  background: #ffffff;
+  background: linear-gradient(
+    180deg,
+    #061739 0,
+    #102d78 5rem,
+    #315bbd 10rem,
+    #7694e7 15rem,
+    #cbd8ff 20rem,
+    #f2f6ff 24rem,
+    #ffffff 28rem,
+    #ffffff 100%
+  );
 }
 
 .hobbies-shell {
@@ -1822,7 +1823,7 @@ body {
   }
 
   .experience-section {
-    padding: 29rem max(1.25rem, env(safe-area-inset-right)) 5rem
+    padding: 3rem max(1.25rem, env(safe-area-inset-right)) 8rem
       max(1.25rem, env(safe-area-inset-left));
   }
 
@@ -1875,7 +1876,7 @@ body {
   }
 
   .hobbies-section {
-    padding: 0 max(1.25rem, env(safe-area-inset-right)) 5rem
+    padding: 29rem max(1.25rem, env(safe-area-inset-right)) 5rem
       max(1.25rem, env(safe-area-inset-left));
   }
 

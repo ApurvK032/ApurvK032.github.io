@@ -16,14 +16,15 @@ interface TimelineEntry {
 const timelineEntries: TimelineEntry[] = [
   {
     id: "graduate-researcher",
-    title: "Graduate Researcher",
+    title: "Graduate Research Assistant",
     subtitle: "Prof. Zhu-Tian Chen’s Lab · University of Minnesota",
     period: "Apr 2026 — Present",
     description:
-      "Working in Prof. Zhu-Tian Chen’s lab, developing human-in-the-loop systems for scalable robot demonstration collection and learning-based manipulation.",
+      "Working in Prof. Zhu-Tian Chen’s lab at the Minnesota Robotics Institute, developing human-in-the-loop systems for scalable robot demonstration collection and learning-based manipulation.",
     highlights: [
-      "Building multimodal data-collection pipelines that synchronize RGB-D observations, robot state, and human demonstrations for bimanual manipulation.",
-      "Preparing datasets and model-training workflows for imitation learning, vision-based policy evaluation, and simulation-to-real validation.",
+      "Built a bimanual teleoperation and data-collection platform for two Trossen WidowX AI arms: Meta Quest 3 control at 90 Hz with zero IK failures, MuJoCo collision checks on every tick, and safety stops.",
+      "Built its data pipeline: lossless stereo recording aligned to arm telemetry (−2.5 ms offset over a 105 s two-arm episode), quality checks on every episode, and LeRobot v3.0 dataset export.",
+      "Co-authored “Probabilistic Physics Digital Twin for Human-Robot Interaction”, under review at IEEE ICRA 2027.",
     ],
     tags: [
       "Robot Learning",
@@ -54,7 +55,7 @@ const timelineEntries: TimelineEntry[] = [
   {
     id: "samaritan-ai",
     title: "SamaritanBio",
-    subtitle: "Lead Technical Engineer · MedTech Startup",
+    subtitle: "Engineering Technical Lead · MedTech Startup",
     period: "Nov 2024 — Jun 2025",
     location: "New Delhi",
     description:
@@ -81,9 +82,9 @@ const timelineEntries: TimelineEntry[] = [
     description:
       "Developed on-vehicle air-pollution mitigation technologies for new vehicles and retrofit applications in collaboration with IIT Delhi, contributing from system design through prototype validation.",
     highlights: [
-      "Coordinated a team of more than four interns working across mechanical, electronics, sensing, and software subsystems.",
+      "Led six interns working across mechanical, electronics, sensing, and software subsystems.",
       "Contributed to product management and design for manufacturing (DFM), including subsystem integration, testing, and technical documentation for real-world vehicle deployment.",
-      "Contributed simulation and validation work used in reports that helped secure a $50K+ grant.",
+      "Earlier, as a Design and Simulations Intern in 2022, contributed simulation and validation work used in reports that helped secure a $50K+ grant.",
     ],
     tags: [
       "Vehicle Emissions",

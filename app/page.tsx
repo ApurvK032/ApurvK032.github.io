@@ -17,9 +17,9 @@ export default function HomePage() {
         email={frontmatter.email}
         phone={frontmatter.phone}
       />
+      <ExperienceTimeline />
       <ProjectsShowcase />
       <SkillsMarquee />
-      <ExperienceTimeline />
       <section
         className="hobbies-section"
         aria-labelledby="hobbies-title"

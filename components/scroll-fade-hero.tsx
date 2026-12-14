@@ -47,7 +47,7 @@ export function ScrollFadeHero({ email, phone }: ScrollFadeHeroProps) {
       dock.dataset.stuck = window.scrollY >= dockThreshold ? "true" : "false";
 
       const experience = document.querySelector<HTMLElement>(
-        ".projects-section",
+        ".experience-section",
       );
       const contactThreshold = experience
         ? experience.getBoundingClientRect().top +

@@ -33,6 +33,8 @@ The production export is written to `out/`.
 - Edit experience and education in `components/experience-timeline.tsx`.
 - Edit hobbies and page order in `app/page.tsx`.
 - Replace the downloadable résumé at `public/resume/Apurv_Kushwaha_Resume.pdf`.
+- Replace the link-preview image at `public/og-image.jpg` (1200×630; set by `ogImage` in `content/details.md`).
+- Add new pages to `public/sitemap.xml`.
 
 ## Asset structure
 

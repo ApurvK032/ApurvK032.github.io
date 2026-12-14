@@ -12,47 +12,50 @@ siteDescription: Robotics portfolio for Apurv Kushwaha, M.S. Robotics at the Uni
 siteUrl: https://apurvkushwaha.com/
 resumeFile: /resume/Apurv_Kushwaha_Resume.pdf
 resumeStatus: Resume PDF is available here for quick review.
-ogImage: /og-image.svg
+ogImage: /og-image.jpg
 ---
 
 ## Summary
 
-Robotics graduate student and engineer working across perception, embedded systems, mechatronics, XR, and autonomy.
+Robotics M.S. student at the University of Minnesota working on robot learning, manipulation, and teleoperation, from collecting demonstrations to running learned policies on real hardware.
 
-Current research combines Meta Quest 3 teleoperation, CAD/RGB-D tracking, inverse kinematics, and safety-gated robot validation. Previous work spans medical devices, environmental systems, firmware, rapid prototyping, and cross-functional technical leadership.
+Current research in Prof. Zhu-Tian Chen's lab covers bimanual Meta Quest 3 teleoperation, synchronized data collection for LeRobot datasets, and camera-only tracking of a 3D-printed leader arm. Independent projects cover vision-language-action fine-tuning, whole-body humanoid control, sim-to-real reinforcement learning, and LLM-written robot controllers. Earlier work spans medical devices, environmental systems, and embedded firmware.
 
 ## Skills
 
-- Robotics and simulation: ROS 2, Gazebo, Nav2, MuJoCo, inverse kinematics, path planning, systems integration
-- Perception and AI: OpenCV, PyTorch, YOLO, SAM2, sensor fusion, computer vision, machine learning
-- Embedded and mechatronics: ESP32, Arduino, Embedded C, PCB design, CAD, sensor integration, I2C, SPI, UART, CAN
-- XR and product development: Meta Quest 3, Unity, C#, Kotlin, Jetpack Compose, FastAPI
-- Engineering tools: Python, C++, MATLAB, Linux, Git, Docker, CMake, SolidWorks, Fusion 360, ANSYS, 3D printing
+- Robot learning: imitation learning, VLA fine-tuning (SmolVLA, GR00T N1.6), reinforcement learning (PPO), sim-to-real, LeRobot, PyTorch
+- Robotics and simulation: MuJoCo, Isaac Lab, Isaac Sim, ROS 2, Nav2, Gazebo, inverse kinematics, motion planning
+- Perception and XR: 6D pose tracking, RGB-D (RealSense, ZED), OpenCV, YOLO, SAM2, Meta Quest 3, WebXR, Unity
+- Software and embedded: Python, C++, Linux, Git, Docker, CMake, CI, ESP32, Arduino, I2C, SPI, UART, CAN, Fusion 360, SolidWorks
 
 ## Education
 
-- Master of Science in Robotics, University of Minnesota Twin Cities, Minneapolis, MN — Aug 2025 to May 2027
+- Master of Science in Robotics (GPA 3.83/4.00), University of Minnesota Twin Cities, Minneapolis, MN — Aug 2025 to May 2027
 - Bachelor of Technology in Engineering Physics, Indian Institute of Technology Guwahati, Guwahati, India — Jul 2020 to May 2024
 
 ## Experience
 
-- Graduate Researcher, University of Minnesota Twin Cities, Minneapolis, MN — Apr 2026 to Present: Developing human-in-the-loop robot manipulation systems that combine Meta Quest 3 teleoperation with CAD/RGB-D tracking of a 3D-printed leader arm for a Trossen WidowX AI manipulator.
-- Implemented task-frame calibration, articulated-joint tracking, inverse kinematics, and safety-gated MuJoCo validation; validated Quest-based hardware control at 90 Hz with zero IK failures in a 51-second run.
-- Lead Technical Engineer, Samaritan AI, New Delhi, India — Nov 2024 to Jun 2025: Led end-to-end development of a smart medical device covering mechanical design, electronics integration, embedded firmware, and prototype validation.
-- Designed CAD parts, used 3D printing for rapid fabrication, assembled electronic subsystems, and integrated sensors into a working prototype presented to 3+ investors and hospitals.
-- Developed ESP32 firmware for real-time sensing and device operation, and built 24-hour reliability tests that improved signal stability and reduced measurement inconsistency by 87%.
-- Research and Development Engineer, Swachh.io, New Delhi, India — May 2024 to Nov 2024: Supported end-to-end development of environmental monitoring and pollution-control prototypes for real-world deployment.
-- Coordinated 4+ interns across mechanical, electronics, and software domains, and contributed simulation and validation work used in reports that helped secure a $50K+ grant.
+- Graduate Research Assistant, Minnesota Robotics Institute, University of Minnesota (Prof. Zhu-Tian Chen's lab), Minneapolis, MN — Apr 2026 to Present: Built a bimanual teleoperation platform for two Trossen WidowX AI arms, with Meta Quest 3 control at 90 Hz, zero IK failures, per-tick MuJoCo collision checks, and safety stops.
+- Built its data pipeline: lossless ZED stereo recording aligned to arm telemetry (−2.5 ms offset over a 105 s two-arm episode), per-episode quality gates, and LeRobot v3.0 dataset export.
+- Developed camera-only teleoperation: a 3D-printed, electronics-free leader arm tracked from RGB-D drives the follower arm, validated in MuJoCo and on hardware.
+- Engineering Technical Lead, SamaritanBio, New Delhi, India — Nov 2024 to Jun 2025: Led end-to-end development of a 24-hour catheter-based urine-monitoring device covering mechanical design, electronics, embedded firmware, and prototype validation.
+- Built a pump-driven bench simulator for 24-hour testing that reduced measurement inconsistency by 87%; demoed the device to 2 hospitals and 3 investors.
+- Research and Development Engineer, Swachh.io, New Delhi, India — May 2024 to Nov 2024: Developed vehicle-mounted pollution-control prototypes, built ESP32 data-acquisition and control systems, and led six interns through integration and testing.
+- Earlier, as a Design and Simulations Intern at Swachh.io (2022), contributed simulation and validation work used in reports that helped secure a $50K+ grant.
+
+## Research
+
+- Probabilistic Physics Digital Twin for Human-Robot Interaction — Y. Hu, H. Chandirasekar, A. Kushwaha, J. King, Z.-T. Chen. Under review at IEEE ICRA 2027. [arXiv:2610.19336](https://arxiv.org/abs/2610.19336)
 
 ## Projects
 
-- Quest 3 Mixed-Reality Bowling Analysis — [code](https://github.com/ApurvK032/quest3-bowling-ball-tracking), [demo](https://drive.google.com/file/d/1ChvX2wGKDNvMor3lKa0ZUYFAq08_IGWq/view?usp=sharing): Course team project combining on-device H.264 capture, YOLO-seeded SAM2 tracking, lane-space trajectory reconstruction, shot statistics, and mixed-reality replay on Meta Quest 3.
-- Application Search and Resume Tailoring Agent — [code](https://github.com/ApurvK032/application-agent): Local-first job-search workflow with 14 employer feeds, cross-source duplicate protection, freshness ranking, evidence-backed application packets, tailored one-page resumes, and review-before-submit form assistance.
-- Semantic-Aware Image Retargeting — [code](https://github.com/sri299792458/cv5561-f25-team-asa), [demo](https://drive.google.com/drive/folders/1WYKXR6nWfwPG4erPfYH2VUe5MtFYo3Ao?usp=sharing): Built a semantic-aware image retargeting pipeline using DINOv3 composition classification, Depth Anything 3, saliency detection, and multi-operator retargeting for intelligent image resizing.
-- Trained a DINOv3-based classifier on the PICD dataset and achieved repo-reported 75–80% validation accuracy for composition-aware retargeting.
-- Autonomous Car Parking Bot — [code](https://github.com/ApurvK032/Autonomous-Car-Parking-Bot): Built a ROS 2 Humble autonomous parking management system with overhead-camera vehicle detection, Nav2 navigation, towing robot lift control, and precise coordinate transformation logic.
-- Implemented OpenCV-based detection, navigation, and fine-positioning logic with reported plus/minus 10 cm positioning accuracy and 100% navigation success in tests.
-- WarehouseBot Pick-and-Drop Optimization — [code](https://github.com/ApurvK032/WarehouseBot-Pick-and-Drop-Optimization): Developed a warehouse optimization system using A* path planning plus greedy, hill climbing, and simulated annealing for task sequencing under precedence constraints; repository experiments report 5–12% route-cost improvement over the greedy baseline.
+- MIRA: Markerless Reactive Arm — [code](https://github.com/ApurvK032/mira-manipulation): Markerless 6D object tracking from one RGB-D camera and CAD models (~60 fps) drives a WidowX AI arm that stacks cubes while a person keeps moving them; PPO policies trained only in MuJoCo run unchanged on the real arm.
+- π-WBC: Humanoid Whole-Body Control — [code](https://github.com/ApurvK032/pi-wbc): PPO teacher-student controller for the 29-DoF Unitree G1, trained in Isaac Lab and run unchanged in Isaac Sim PhysX and MuJoCo; 1 fall in 66,000 MuJoCo test episodes without kicks.
+- humanoid-vla — [code](https://github.com/ApurvK032/humanoid-vla): SmolVLA fine-tuned for language-conditioned block sorting on a simulated Unitree G1; 73% closed-loop success on held-out layouts (51 of 70 episodes).
+- dex-coder — [code](https://github.com/ApurvK032/dex-coder): An LLM coding agent writes camera-only controllers for a Unitree G1 with a Dex3 hand; 5 of 5 runs produced a working controller with 92-100% success on unseen layouts.
+- ROS LLM Ops — [code](https://github.com/ApurvK032/ros-llm-ops): Mission supervisor and evidence-gated recovery agent for a ROS 2 warehouse robot, evaluated over 234 simulated missions.
+- Bimanual teleoperation and data collection — [code](https://github.com/ApurvK032/bimanual-teleop-data-collection), [demo](https://www.youtube.com/watch?v=5dVzGSaLcpU): Meta Quest 3 teleoperation of two WidowX AI arms with synchronized recording and LeRobot v3.0 export.
+- Quest 3 Mixed-Reality Bowling Analysis — [code](https://github.com/ApurvK032/quest3-bowling-ball-tracking), [demo](https://drive.google.com/file/d/1ChvX2wGKDNvMor3lKa0ZUYFAq08_IGWq/view?usp=sharing): Course team project combining YOLO-seeded SAM2 tracking, lane-space trajectory reconstruction, and mixed-reality replay on Meta Quest 3.
 
 ## Achievements
 
