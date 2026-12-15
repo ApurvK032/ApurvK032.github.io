@@ -21,7 +21,7 @@ const personJsonLd = {
   url: frontmatter.siteUrl,
   image: new URL(frontmatter.ogImage, frontmatter.siteUrl).toString(),
   description: frontmatter.headline,
-  jobTitle: "Graduate Research Assistant, Robotics",
+  jobTitle: "Graduate Researcher, Robotics",
   affiliation: {
     "@type": "CollegeOrUniversity",
     name: "University of Minnesota Twin Cities",

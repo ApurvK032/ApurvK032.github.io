@@ -16,7 +16,7 @@ interface TimelineEntry {
 const timelineEntries: TimelineEntry[] = [
   {
     id: "graduate-researcher",
-    title: "Graduate Research Assistant",
+    title: "Graduate Researcher",
     subtitle: "Prof. Zhu-Tian Chen’s Lab · University of Minnesota",
     period: "Apr 2026 — Present",
     description:

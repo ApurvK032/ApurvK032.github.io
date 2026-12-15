@@ -35,7 +35,7 @@ Current research in Prof. Zhu-Tian Chen's lab covers bimanual Meta Quest 3 teleo
 
 ## Experience
 
-- Graduate Research Assistant, Minnesota Robotics Institute, University of Minnesota (Prof. Zhu-Tian Chen's lab), Minneapolis, MN — Apr 2026 to Present: Built a bimanual teleoperation platform for two Trossen WidowX AI arms, with Meta Quest 3 control at 90 Hz, zero IK failures, per-tick MuJoCo collision checks, and safety stops.
+- Graduate Researcher, Minnesota Robotics Institute, University of Minnesota (Prof. Zhu-Tian Chen's lab), Minneapolis, MN — Apr 2026 to Present: Built a bimanual teleoperation platform for two Trossen WidowX AI arms, with Meta Quest 3 control at 90 Hz, zero IK failures, per-tick MuJoCo collision checks, and safety stops.
 - Built its data pipeline: lossless ZED stereo recording aligned to arm telemetry (−2.5 ms offset over a 105 s two-arm episode), per-episode quality gates, and LeRobot v3.0 dataset export.
 - Developed camera-only teleoperation: a 3D-printed, electronics-free leader arm tracked from RGB-D drives the follower arm, validated in MuJoCo and on hardware.
 - Engineering Technical Lead, SamaritanBio, New Delhi, India — Nov 2024 to Jun 2025: Led end-to-end development of a 24-hour catheter-based urine-monitoring device covering mechanical design, electronics, embedded firmware, and prototype validation.
