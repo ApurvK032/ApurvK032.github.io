@@ -22,7 +22,7 @@ const timelineEntries: TimelineEntry[] = [
     description:
       "Working in Prof. Zhu-Tian Chen’s lab at the Minnesota Robotics Institute, developing human-in-the-loop systems for scalable robot demonstration collection and learning-based manipulation.",
     highlights: [
-      "Built a bimanual teleoperation and data-collection platform for two Trossen WidowX AI arms: Meta Quest 3 control at 90 Hz with zero IK failures, MuJoCo collision checks on every tick, and safety stops.",
+      "Built a bimanual teleoperation and data-collection platform for two Trossen WidowX AI arms: Meta Quest 3 control at 90 Hz with MuJoCo collision checks on every tick and safety stops.",
       "Built its data pipeline: lossless stereo recording aligned to arm telemetry (−2.5 ms offset over a 105 s two-arm episode), quality checks on every episode, and LeRobot v3.0 dataset export.",
       "Co-authored “Probabilistic Physics Digital Twin for Human-Robot Interaction”, under review at IEEE ICRA 2027.",
     ],

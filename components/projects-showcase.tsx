@@ -55,9 +55,8 @@ const teleopModes: TeleopMode[] = [
         collision safety, and selectable RGB-D views.
         <br />
         <br />
-        Validated over 8,084 physical control cycles with zero IK or safety
-        failures. Ready for demonstration collection and vision-based policy
-        training.
+        Validated over 8,084 physical control cycles. Ready for demonstration
+        collection and vision-based policy training.
       </>
     ),
     image: "/media/projects/previews/widowx-quest-28-40.mp4",
