@@ -30,7 +30,7 @@ Current research in Prof. Zhu-Tian Chen's lab covers bimanual Meta Quest 3 teleo
 
 ## Education
 
-- Master of Science in Robotics (GPA 3.83/4.00), University of Minnesota Twin Cities, Minneapolis, MN — Aug 2025 to May 2027
+- Master of Science in Robotics (GPA 3.89/4.00), University of Minnesota Twin Cities, Minneapolis, MN — Aug 2025 to May 2027
 - Bachelor of Technology in Engineering Physics, Indian Institute of Technology Guwahati, Guwahati, India — Jul 2020 to May 2024
 
 ## Experience

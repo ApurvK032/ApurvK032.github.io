@@ -37,7 +37,7 @@ const timelineEntries: TimelineEntry[] = [
   {
     id: "umn-robotics",
     title: "University of Minnesota Twin Cities",
-    subtitle: "M.S. Robotics · GPA 3.83/4.00",
+    subtitle: "M.S. Robotics · GPA 3.89/4.00",
     period: "Aug 2025 — May 2027",
     description:
       "Graduate training at the intersection of perception, autonomy, and intelligent physical systems, with an emphasis on translating algorithms into reliable behavior in simulation and on real robots.",
